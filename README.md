@@ -54,7 +54,7 @@ hobbies:
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavya-kumar-908978377/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavyaku11/)
 [![Gmail](https://img.shields.io/badge/-Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bhavyapwioi@gmail.com)
 
 
@@ -105,6 +105,6 @@ hobbies:
 
 <img src="https://capsule-render.vercel.app/api?type=shark&color=gradient&customColorList=6,11,20&height=100&section=footer&reversal=true" width="100%"/>
 
-<sub>made with <b>💗</b> &nbsp;|&nbsp; <b>Bhavya Kumar</b> &nbsp;|&nbsp; Bengaluru 2026</sub>
+
 
 </div>

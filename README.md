@@ -28,23 +28,25 @@ A Passionate Developer and Problem Solver
 
 ```yaml
 name      : Bhavya Kumar
-role      : Student
+role      : Student | Open-Source Contributor
 location  : Bengaluru, Karnataka, India
 degree    : B.Tech CSE  |  Semester 3
 
 focus:
-  - Frontend Development
+  - Full Stack Development
   - Data Structures & Algorithms
-  - UI/UX Design
+  - Open-Source Computer Vision & Systems (Rust, Python, Metal GPU)
 
 currently_learning:
   - System Design Fundamentals
+  - 3D Geometric Vision & GPU Kernels
   - AI/ML Basics
 
 hobbies:
-  - Coding
+  - Open Source
   - Vibe Coding
   - Hackathons
+  - Building Side Projects
 
 ```
 

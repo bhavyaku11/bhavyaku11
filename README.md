@@ -16,7 +16,28 @@
 
 ### `> whoami`
 
-<img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/whoami_card.svg" width="100%" alt="whoami — Bhavya Kumar" />
+```rust
+name      : Bhavya Kumar
+role      : Student | Open-Source Contributor
+location  : Bengaluru, Karnataka, India
+degree    : B.Tech CSE  |  Semester 3
+
+focus:
+  - Full Stack Development
+  - Data Structures & Algorithms
+  - Open-Source Computer Vision & Systems (Rust, Python, Metal GPU)
+
+currently_learning:
+  - System Design Fundamentals
+  - 3D Geometric Vision & GPU Kernels
+  - AI/ML Basics
+
+hobbies:
+  - Open Source
+  - Vibe Coding
+  - Hackathons
+  - Building Side Projects
+```
 
 <br clear="right"/>
 

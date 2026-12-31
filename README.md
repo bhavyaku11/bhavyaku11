@@ -61,19 +61,15 @@ hobbies:
 
 ---
 
-
 ## 🧊 3D Contribution Graph
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3d contributions" />
+<img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
 
 </div>
 
 ---
-
-
-
 
 <div align="center">
 
@@ -81,8 +77,6 @@ hobbies:
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=shark&color=0:f7d894,16:e4a55b,38:b57445,68:2a5760,100:163642&height=100&section=footer&reversal=true" width="100%"/>
-
-
+<img src="https://capsule-render.vercel.app/api?type=shark&color=0:f7d894,16:e4a55b,38:b57445,68:2a5760,100:163642&height=100&section=footer&reversal=true" width="100%" alt="Themed footer wave" />
 
 </div>

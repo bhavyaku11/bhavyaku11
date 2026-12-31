@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 116 36" width="116" height="36" role="img" aria-label="Gmail">
+  <defs>
+    <linearGradient id="gmBg" x1="0" y1="0" x2="116" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#112630" />
+      <stop offset="100%" stop-color="#0d1e27" />
+    </linearGradient>
+    <linearGradient id="gmBr" x1="0" y1="0" x2="116" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e8c486" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#d48948" stop-opacity="0.56" />
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="114.5" height="34.5" rx="17.25" fill="url(#gmBg)" stroke="url(#gmBr)" stroke-width="1.1" />
+  <!-- Crisp minimal Gmail envelope M glyph in lantern gold -->
+  <g transform="translate(18,9) scale(0.75)" fill="#e8c486">
+    <path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/>
+  </g>
+  <text x="45" y="22.8" fill="#efe4c6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500" letter-spacing="0.35">Gmail</text>
+</svg>

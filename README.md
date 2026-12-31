@@ -41,14 +41,10 @@ hobbies:
 
 <br clear="right"/>
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavyaku11/)
-[![Gmail](https://img.shields.io/badge/-Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:bhavyapwioi@gmail.com)
-
-
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/bhavyaku11/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/btn_linkedin.svg" width="132" height="36" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:bhavyapwioi@gmail.com"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/btn_gmail.svg" width="116" height="36" alt="Gmail" /></a>
+</p>
 
 ---
 

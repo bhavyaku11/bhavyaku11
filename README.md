@@ -48,7 +48,7 @@ hobbies:
 
 ---
 
-### `> tech --stack`
+### `> tech-stack`
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/header_languages.svg" width="85%" alt="LANGUAGES" />
@@ -97,7 +97,7 @@ hobbies:
 
 ---
 
-## 🧊 3D Contribution Graph
+### `> 3D Contribution Graph`
 
 <div align="center">
 

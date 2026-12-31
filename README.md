@@ -9,16 +9,9 @@
 </div>
 
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/subtitle_bar.svg" width="90%" alt="Open-source contributor · Full-stack engineer" />
 </div>
-
-<br/>
-
-<h3 align="center">
-A Passionate Developer and Problem Solver
-&nbsp;<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" alt="Fire" width="25" height="25" />
-&nbsp;<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" alt="Rocket" width="25" height="25" />
-&nbsp;<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People%20with%20professions/Man%20Technologist%20Medium-Light%20Skin%20Tone.png" alt="Dev" width="25" height="25" />
-</h3>
 
 <br/>
 

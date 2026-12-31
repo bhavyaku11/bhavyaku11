@@ -99,7 +99,7 @@ hobbies:
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="80%" />
+<img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/lantern_epigraph.svg" width="90%" alt="Brian Kernighan quote on debugging" />
 
 <br/><br/>
 

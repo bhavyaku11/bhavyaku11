@@ -56,19 +56,7 @@ hobbies:
 ### `> tech --stack`
 
 <div align="center">
-
-**Languages**
-
-[![Skills](https://skillicons.dev/icons?i=java,cpp,c,js,html,css&theme=dark)](https://skillicons.dev)
-
-**Design & Tools**
-
-[![Skills](https://skillicons.dev/icons?i=figma,git,github,gitlab,vscode,bootstrap&theme=dark)](https://skillicons.dev)
-
-**Currently Learning**
-
-[![Skills](https://skillicons.dev/icons?i=react,nodejs,mongodb&theme=dark)](https://skillicons.dev)
-
+  <img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/tech_stack.svg" width="90%" alt="Tech stack" />
 </div>
 
 ---

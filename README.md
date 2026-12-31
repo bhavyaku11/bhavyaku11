@@ -4,7 +4,7 @@
 <!-- TYPING - NAME -->
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Comfortaa&weight=700&size=40&duration=2000&pause=1000&color=C77DFF&center=true&vCenter=true&width=650&height=80&lines=I+am+Bhavya+Kumar)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Comfortaa&weight=700&size=40&duration=2000&pause=1000&color=F2C374&center=true&vCenter=true&width=650&height=80&lines=I+am+Bhavya+Kumar)](https://git.io/typing-svg)
 
 </div>
 
@@ -103,7 +103,7 @@ hobbies:
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=shark&color=gradient&customColorList=6,11,20&height=100&section=footer&reversal=true" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=shark&color=0:f7d894,16:e4a55b,38:b57445,68:2a5760,100:163642&height=100&section=footer&reversal=true" width="100%"/>
 
 
 

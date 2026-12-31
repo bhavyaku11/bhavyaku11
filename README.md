@@ -55,9 +55,50 @@ hobbies:
 
 ### `> tech --stack`
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/tech_stack.svg" width="90%" alt="Tech stack" />
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/header_languages.svg" width="85%" alt="LANGUAGES" />
+</p>
+<p align="center">
+  <a href="https://www.rust-lang.org/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/rust.svg" width="46" height="46" alt="Rust" /></a>&nbsp;
+    <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/python.svg" width="46" height="46" alt="Python" /></a>&nbsp;
+    <a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/ts.svg" width="46" height="46" alt="TypeScript" /></a>&nbsp;
+    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/js.svg" width="46" height="46" alt="JavaScript" /></a>&nbsp;
+    <a href="https://isocpp.org/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/cpp.svg" width="46" height="46" alt="C++" /></a>&nbsp;
+    <a href="https://dev.java/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/java.svg" width="46" height="46" alt="Java" /></a>&nbsp;
+    <a href="https://en.cppreference.com/w/c"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/c.svg" width="46" height="46" alt="C" /></a>&nbsp;
+    <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/html.svg" width="46" height="46" alt="HTML5" /></a>&nbsp;
+    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/css.svg" width="46" height="46" alt="CSS3" /></a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/header_frameworks.svg" width="85%" alt="FRAMEWORKS & BACKEND" />
+</p>
+<p align="center">
+  <a href="https://react.dev/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/react.svg" width="46" height="46" alt="React" /></a>&nbsp;
+    <a href="https://nextjs.org/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/nextjs.svg" width="46" height="46" alt="Next.js" /></a>&nbsp;
+    <a href="https://tailwindcss.com/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/tailwind.svg" width="46" height="46" alt="Tailwind CSS" /></a>&nbsp;
+    <a href="https://nodejs.org/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/nodejs.svg" width="46" height="46" alt="Node.js" /></a>&nbsp;
+    <a href="https://expressjs.com/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/express.svg" width="46" height="46" alt="Express.js" /></a>&nbsp;
+    <a href="https://fastapi.tiangolo.com/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/fastapi.svg" width="46" height="46" alt="FastAPI" /></a>&nbsp;
+    <a href="https://flutter.dev/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/flutter.svg" width="46" height="46" alt="Flutter" /></a>&nbsp;
+    <a href="https://tauri.app/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/tauri.svg" width="46" height="46" alt="Tauri" /></a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/header_tools.svg" width="85%" alt="DATABASES & TOOLS" />
+</p>
+<p align="center">
+  <a href="https://www.postgresql.org/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/postgres.svg" width="46" height="46" alt="PostgreSQL" /></a>&nbsp;
+    <a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/mysql.svg" width="46" height="46" alt="MySQL" /></a>&nbsp;
+    <a href="https://www.mongodb.com/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/mongodb.svg" width="46" height="46" alt="MongoDB" /></a>&nbsp;
+    <a href="https://www.sqlite.org/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/sqlite.svg" width="46" height="46" alt="SQLite" /></a>&nbsp;
+    <a href="https://supabase.com/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/supabase.svg" width="46" height="46" alt="Supabase" /></a>&nbsp;
+    <a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/docker.svg" width="46" height="46" alt="Docker" /></a>&nbsp;
+    <a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/git.svg" width="46" height="46" alt="Git" /></a>&nbsp;
+    <a href="https://github.com/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/github.svg" width="46" height="46" alt="GitHub" /></a>&nbsp;
+    <a href="https://code.visualstudio.com/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/vscode.svg" width="46" height="46" alt="VS Code" /></a>&nbsp;
+    <a href="https://www.figma.com/"><img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/icons/figma.svg" width="46" height="46" alt="Figma" /></a>
+</p>
 
 ---
 

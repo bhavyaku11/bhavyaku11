@@ -8,7 +8,6 @@
 
 </div>
 
-
 <div align="center">
   <img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/subtitle_bar.svg" width="90%" alt="Open-source contributor · Full-stack engineer" />
 </div>

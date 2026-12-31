@@ -1,16 +1,14 @@
 <!-- MASTER HEAD BANNER -->
 <img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/cliff_wanderer_gouache_16x9.gif" width="100%" />
 
-<!-- TYPING - NAME -->
-<div align="center">
+<!-- TYPING - NAME & SUBTITLE -->
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Comfortaa&weight=700&size=40&duration=2000&pause=1000&color=F2C374&center=true&vCenter=true&width=650&height=56&lines=I+am+Bhavya+Kumar" alt="I am Bhavya Kumar" /></a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Comfortaa&weight=700&size=40&duration=2000&pause=1000&color=F2C374&center=true&vCenter=true&width=650&height=80&lines=I+am+Bhavya+Kumar)](https://git.io/typing-svg)
-
-</div>
-
-<div align="center">
+<p align="center">
   <img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/assets/subtitle_bar.svg" width="90%" alt="Open-source contributor · Full-stack engineer" />
-</div>
+</p>
 
 <br/>
 
